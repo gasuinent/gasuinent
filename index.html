@@ -25,11 +25,6 @@
     .desktop-nav{display:flex;align-items:center;justify-content:flex-end;gap:1px;flex-wrap:nowrap}
     .desktop-nav a{padding:10px 7px;border-radius:9px;color:var(--muted);font-size:14px;font-weight:850;white-space:nowrap}
     .desktop-nav a:hover,.desktop-nav a.active{background:rgba(224,179,84,.13);color:var(--gold2)}
-    .nav-dropdown{position:relative;display:flex;align-items:center}
-    .nav-dropdown .nav-submenu{display:none;position:absolute;top:100%;left:0;min-width:132px;padding:8px;background:#090909;border:1px solid #594a2c;border-radius:12px;box-shadow:0 12px 28px rgba(0,0,0,.55);z-index:120}
-    .nav-dropdown:hover .nav-submenu,.nav-dropdown:focus-within .nav-submenu{display:block}
-    .desktop-nav .nav-submenu a{display:block;padding:10px 12px;border-radius:8px}
-    .desktop-nav .nav-submenu a:hover{background:rgba(224,179,84,.16);color:var(--gold2)}
     .menu-btn{display:none;width:58px;height:58px;border:1px solid var(--line);border-radius:18px;background:#141519;color:var(--gold2);font-size:30px;cursor:pointer;flex:0 0 auto}
     .mobile-nav{display:none;position:fixed;inset:86px 0 0;z-index:1000;background:rgba(0,0,0,.985);padding:22px;overflow-y:auto;overscroll-behavior:contain;border-top:1px solid var(--line);box-shadow:0 18px 40px rgba(0,0,0,.55)}
     .mobile-nav.open{display:block}
@@ -158,7 +153,7 @@ head{text-align:center;margin-bottom:56px}
 <a class="brand" href="index.html"><img alt="가수인생활 엔터테인먼트 로고" src="logo.png"/><span>가수인생활 <b>엔터테인먼트</b></span></a>
 <nav aria-label="PC 주요 메뉴" class="desktop-nav">
 <a class="active" href="index.html">홈</a><a href="about.html">회사소개</a><a href="partners.html">함께하는 단체</a><a href="artists.html">소속가수</a>
-<a href="news.html">뉴스</a><div class="nav-dropdown"><a class="nav-parent" href="midam.html">미담</a><div class="nav-submenu"><a href="midam.html">미담</a><a href="press.html">언론보도</a></div></div><a href="notice.html">공지</a><a href="schedule.html">일정</a>
+<a href="news.html">뉴스</a><a href="midam.html">미담</a><a href="press.html">언론보도</a><a href="notice.html">공지</a><a href="schedule.html">일정</a>
 <a href="projects.html">실적</a><a href="resources.html">자료실</a><a href="video.html">영상센터</a>
 <a href="gallery.html">갤러리</a><a href="contact.html">문의</a>
 </nav>
